@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Local planning / sprint / proof / delivery docs — not part of the public repo
+/docs/
+/devops-stage1-sprint_v1_0.md
+/devops-stage1-hardening-sprint_v1_0.md
+/devops-stage1-proof-sprint_v1_0.md
